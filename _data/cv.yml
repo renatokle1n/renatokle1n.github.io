@@ -1,189 +1,203 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Renato Aloisio dos Santos Klein
+  label: PhD Student in Applied Mathematics
+  location: Porto Alegre, Brazil
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
-  social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+  summary: Applied mathematician working on numerical methods for the particle transport / radiative transfer equation and on scientific machine learning (physics-informed neural networks, operator learning) for forward and inverse problems.
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
+      - institution: Federal University of Rio Grande do Sul (UFRGS)
+        location: Porto Alegre, Brazil
+        area: Applied Mathematics
         studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+        start_date: 2025
+        end_date: present
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Research line: Particle Transport Theory."
+          - "Supervisor: Prof. Dr. Pedro H. A. Konzen (UFRGS). Co-supervisor: Prof. Dr. Thomas Richter (OVGU, Germany)."
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Federal University of Rio Grande do Sul (UFRGS)
+        location: Porto Alegre, Brazil
+        area: Applied Mathematics
+        studyType: M.Sc.
+        start_date: 2022
+        end_date: 2025
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Thesis: Acceleration method for the particle transport equation with forward-peaked anisotropy via the Fokker-Planck approximation."
+          - "Supervisor: Prof. Dr. Julio C. L. Fernandes."
+
+      - institution: Federal University of Rio Grande do Sul (UFRGS)
+        location: Porto Alegre, Brazil
+        area: Applied and Computational Mathematics
+        studyType: B.Sc.
+        start_date: 2017
+        end_date: 2022
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Federal University of Rio Grande do Sul (UFRGS)
+        position: Doctoral Scholarship Holder (CNPq)
+        start_date: 2025
+        end_date: present
+        summary: Numerical methods for the particle transport equation; scientific machine learning for radiative-transfer inverse problems.
+
+      - company: Graduate Program in Applied Mathematics, UFRGS
+        position: Deputy Student Representative (Committee and Council)
+        start_date: 2026
+        end_date: 2027
+
+      - company: Pipac Brasil
+        position: Machine Learning Developer
+        location: Porto Alegre, Brazil
+        start_date: 2024-09
+        end_date: 2026-02
+        summary: Computer vision models to automate medical report generation for peritoneal carcinomatosis patients.
         highlights:
-          - Relativity
-          - Description 2.
+          - Lesion detection in laparoscopy images with YOLOv8, followed by segmentation of individual metastases via clustering-based binarization.
+          - Metastasis sizes calibrated against a reference clip for scale-invariant measurements, supporting a 0-3 severity index per region.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Federal University of Rio Grande do Sul (UFRGS)
+        position: Master's Research Fellow
+        start_date: 2022-08
+        end_date: 2024-05
+
+      - company: Federal University of Rio Grande do Sul (UFRGS)
+        position: Undergraduate Research Fellow (Scientific Initiation)
+        start_date: 2019-04
+        end_date: 2022-05
+        summary: "Project: transport theory of neutral particles in nuclear reactors (supervisor: J. C. L. Fernandes)."
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+          - "Scholarship periods: 04/2019-07/2019, 01/2020-08/2020, 09/2020-08/2021, 09/2021-05/2022."
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+      - name: Theory of Neutral Particle Transport in Nuclear Reactors
+        summary: Mathematical modeling in nuclear reactor physics via neutron transport and diffusion equations.
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - Hankel transform-based semi-analytical solutions for neutron diffusion in cylindrical reactors.
+          - Fokker-Planck-based synthetic acceleration for forward-peaked, strongly scattering problems, cutting iteration counts by up to three orders of magnitude compared with Source Iteration and Diffusion Synthetic Acceleration.
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    Publications:
+      - title: "A novel solution of the multi-group neutron diffusion equation by the Hankel transform formalism"
+        authors:
+          - R. A. S. Klein
+          - J. C. L. Fernandes
+        publisher: "Integral Methods in Science and Engineering, Birkhäuser, Cham (book chapter, pp. 157-168)"
+        releaseDate: 2022
+        url: https://doi.org/10.1007/978-3-031-07171-3_11
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - title: "Acceleration method for the particle transport equation with forward-peaked anisotropy via the Fokker-Planck approximation"
+        authors:
+          - R. A. S. Klein
+        publisher: "M.Sc. thesis, UFRGS"
+        releaseDate: 2025
+        url: https://lume.ufrgs.br/handle/10183/292076
+
+      - title: "PINN-SP1 for absorption estimation in radiative transfer: discrete detectors and sensitivity analysis"
+        authors:
+          - R. A. S. Klein
+        publisher: "Oral presentation, III ERMAC-SC, UFSC, Florianópolis"
+        releaseDate: 2026
+
+      - title: "PINN-SP1 application for absorption estimation in radiative transfer problems"
+        authors:
+          - R. A. S. Klein
+          - P. H. A. Konzen
+        publisher: "Poster, Sexto Colóquio de Matemática da Região Sul, UFSM, Santa Maria"
+        releaseDate: 2025
+
+      - title: "Acceleration method for the particle transport equation with strong anisotropy"
+        authors:
+          - R. A. S. Klein
+        publisher: "Poster, 34th Brazilian Mathematical Colloquium, IMPA, Rio de Janeiro"
+        releaseDate: 2023
+
+      - title: "A Fokker-Planck-based acceleration technique for multi-physics problems in highly forward-peaked scattering settings"
+        authors:
+          - R. A. S. Klein
+        publisher: "Poster, LACIAM, FGV EMAp, Rio de Janeiro"
+        releaseDate: 2023
+
+      - title: "Acceleration method for the transport equation with forward-peaked anisotropy via the Fokker-Planck approximation"
+        authors:
+          - R. A. S. Klein
+          - J. C. L. Fernandes
+        publisher: "XI ERMAC-RS, Pelotas"
+        releaseDate: 2023
+
+      - title: "Solution of the multi-group neutron diffusion equation via the Hankel transform"
+        authors:
+          - R. A. S. Klein
+          - J. C. L. Fernandes
+        publisher: "Salão de Iniciação Científica, UFRGS"
+        releaseDate: 2021
+
+      - title: "Generalization of the neutron diffusion solution in multi-region systems for the steady state"
+        authors:
+          - R. A. S. Klein
+          - J. C. L. Fernandes
+        publisher: "Salão de Iniciação Científica, UFRGS"
+        releaseDate: 2020
+
+    Awards:
+      - title: "Doctoral research scholarship"
+        awarder: CNPq
+        date: 2025
+
+      - title: "Master's research scholarship"
+        awarder: CAPES
+        date: 2022
+
+      - title: "Undergraduate research scholarship"
+        awarder: BIC UFRGS
+        date: 2019
+
+    Certificates:
+      - name: "Summer School and Workshop on Optimization and Operator Learning (72h)"
+        date: 2026
+        issuer: "UNT, Trujillo, Peru (SaC3)"
+
+      - name: "Winter School and Workshop on Numerical Linear Algebra (30h)"
+        date: 2025
+        issuer: "UNALM, Lima, Peru (SaC3)"
+
+      - name: "Artificial Intelligence for Hydrological Modelling (3h)"
+        date: 2025
+        issuer: "XII ERMAC-RS, UFRGS"
+
+      - name: "Machine Learning, graduate-level course"
+        date: 2024
+        issuer: "IMPA Summer Program"
+
+      - name: "Workshop on Quantum Computing, IBM (8h)"
+        date: 2024
+        issuer: "IMPA"
+
+      - name: "Computational Implementation of Electrical Impedance Tomography"
+        date: 2023
+        issuer: "IMPA"
+
+      - name: "Fundamentals of Artificial Neural Networks with Mathematical Applications"
+        date: 2023
+        issuer: "UFPel"
+
+    Skills:
+      - name: Programming
+        keywords: "Python, C/C++, Parallel computing, Linux/HPC, LaTeX"
+      - name: Numerical Methods
+        keywords: "Finite elements, Discontinuous Galerkin, Finite differences, Discrete ordinates, Source iteration, Synthetic acceleration, Numerical linear algebra, Integral transforms"
+      - name: Machine Learning
+        keywords: "Physics-informed neural networks, Neural tangent kernel training, Operator learning, PyTorch, Computer vision (YOLO, segmentation)"
+
+    Languages:
+      - name: Portuguese
+        summary: Native
+      - name: English
+        summary: B2 (CEFR)
+      - name: Spanish
+        summary: Intermediate
+      - name: German
+        summary: Beginner
+
+    Interests:
+      - name: Applied Mathematics
+        keywords: "Radiative Transfer, Particle Transport, Inverse Problems, Numerical Methods, Scientific Machine Learning"
