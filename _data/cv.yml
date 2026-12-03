@@ -3,7 +3,7 @@ cv:
   label: PhD Student in Applied Mathematics
   location: Porto Alegre, Brazil
   image: ""
-  summary: Applied mathematician working on numerical methods for the particle transport / radiative transfer equation and on scientific machine learning (physics-informed neural networks, operator learning) for forward and inverse problems.
+  summary: Applied mathematician working on numerical methods for the particle transport / radiative transfer equation and on scientific machine learning (physics-informed neural networks) for forward and inverse problems.
 
   sections:
     Education:

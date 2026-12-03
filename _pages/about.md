@@ -27,7 +27,7 @@ latest_posts:
 
 I am a PhD student in Applied Mathematics at the [Federal University of Rio Grande do Sul (UFRGS)](https://www.ufrgs.br/), Brazil, supervised by Prof. Pedro H. A. Konzen and co-supervised by Prof. Thomas Richter (OVGU, Germany). I hold a CNPq doctoral scholarship.
 
-I work on numerical methods for the particle transport / radiative transfer equation and on scientific machine learning (physics-informed neural networks and operator learning) for forward and inverse problems, with applications such as optical tomography.
+I work on numerical methods for the particle transport / radiative transfer equation and on scientific machine learning (physics-informed neural networks) for forward and inverse problems, with applications such as optical tomography.
 
 I received my M.Sc. in Applied Mathematics (2025) and my B.Sc. in Applied and Computational Mathematics (2022) from UFRGS. My [master's thesis](https://lume.ufrgs.br/handle/10183/292076) developed an acceleration method for the particle transport equation with forward-peaked anisotropy via the Fokker-Planck approximation. From 2024 to 2026 I was also a machine learning developer at Pipac Brasil, working on computer vision for the assessment of peritoneal carcinomatosis.
 
