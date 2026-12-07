@@ -25,7 +25,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a PhD student in Applied Mathematics at the [Federal University of Rio Grande do Sul (UFRGS)](https://www.ufrgs.br/), Brazil, supervised by Prof. Pedro H. A. Konzen and co-supervised by Prof. Thomas Richter (OVGU, Germany). I hold a CNPq doctoral scholarship.
+I am a PhD student in Applied Mathematics at the [Federal University of Rio Grande do Sul (UFRGS)](https://www.ufrgs.br/), Brazil, supervised by Prof. [Pedro H. A. Konzen](https://notaspedrok.com.br/prof/) and co-supervised by Prof. [Thomas Richter](https://numerics.ovgu.de/people/richter/) (OVGU, Germany). I hold a CNPq doctoral scholarship.
 
 I work on numerical methods for the particle transport / radiative transfer equation and on scientific machine learning (physics-informed neural networks) for forward and inverse problems, with applications such as optical tomography.
 

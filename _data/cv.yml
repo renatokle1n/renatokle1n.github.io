@@ -58,7 +58,7 @@ cv:
 
       - company: Federal University of Rio Grande do Sul (UFRGS)
         position: Master's Research Fellow
-        start_date: 2022-08
+        start_date: 2022-06
         end_date: 2024-05
 
       - company: Federal University of Rio Grande do Sul (UFRGS)
@@ -70,20 +70,68 @@ cv:
           - "Scholarship periods: 04/2019-07/2019, 01/2020-08/2020, 09/2020-08/2021, 09/2021-05/2022."
 
     Projects:
+      - name: Deep Learning for Inverse Problems in Radiative Transport
+        start_date: 2025-05
+        end_date: present
+        summary: "UFRGS research project no. 44840 (2023-2027), coordinated by Prof. Pedro H. A. Konzen."
+        highlights:
+          - Study of deep learning techniques for solving inverse problems in neutral particle transport.
+
+      - name: Method of Characteristics Aided by Deep Learning Techniques
+        start_date: 2025-05
+        end_date: present
+        summary: "UFRGS research project no. 43768 (2023-2027), coordinated by Prof. Pedro H. A. Konzen."
+        highlights:
+          - Deep learning and the method of characteristics for modeling energy transport by radiative transfer, relevant to high-temperature engineering applications.
+
       - name: Theory of Neutral Particle Transport in Nuclear Reactors
+        start_date: 2019-04
+        end_date: 2022-05
         summary: Mathematical modeling in nuclear reactor physics via neutron transport and diffusion equations.
         highlights:
           - Hankel transform-based semi-analytical solutions for neutron diffusion in cylindrical reactors.
           - Fokker-Planck-based synthetic acceleration for forward-peaked, strongly scattering problems, cutting iteration counts by up to three orders of magnitude compared with Source Iteration and Diffusion Synthetic Acceleration.
 
     Publications:
-      - title: "A novel solution of the multi-group neutron diffusion equation by the Hankel transform formalism"
+      - title: "Adaptive PINN-SP1: NTK-based penalties for noisy inverse problems in radiative transfer"
         authors:
           - R. A. S. Klein
-          - J. C. L. Fernandes
-        publisher: "Integral Methods in Science and Engineering, Birkhäuser, Cham (book chapter, pp. 157-168)"
-        releaseDate: 2022
-        url: https://doi.org/10.1007/978-3-031-07171-3_11
+        publisher: "Oral presentation, 2nd Graduate Studies Symposium (Salão da Pós-Graduação), UFRGS"
+        releaseDate: 2026
+
+      - title: "Discontinuous Galerkin finite element method for the transport equation with two-dimensional discontinuous parameters"
+        authors:
+          - R. A. S. Klein
+          - P. H. A. Konzen
+        publisher: "Full paper, XXIX ENMC / XVII ECTM"
+        releaseDate: 2026
+        summary: '<a href="/assets/pdf/klein2026-enmc.pdf" target="_blank" aria-label="PDF" title="PDF"><i class="fa-solid fa-file-pdf fa-lg"></i></a>'
+
+      - title: "Adaptive PINN-SP1: NTK-based penalties for noisy inverse problems in radiative transfer"
+        authors:
+          - R. A. S. Klein
+          - P. H. A. Konzen
+        publisher: "Oral presentation, XLV CNMAC, Presidente Prudente"
+        releaseDate: 2026
+        summary: '<a href="/assets/pdf/klein2026-cnmac.pdf" target="_blank" aria-label="PDF" title="PDF"><i class="fa-solid fa-file-pdf fa-lg"></i></a>'
+
+      - title: "PINN-SP1 for absorption estimation in radiative transfer: discrete detectors and sensitivity analysis"
+        authors:
+          - R. A. S. Klein
+          - P. H. A. Konzen
+        publisher: "Oral presentation, III ERMAC-SC, UFSC, Florianópolis"
+        releaseDate: 2026
+        url: https://www.even3.com.br/anais/ermac-sc-2026-632874/
+        summary: '<a href="/assets/pdf/klein2026-ermac-sc.pdf" target="_blank" aria-label="PDF" title="PDF"><i class="fa-solid fa-file-pdf fa-lg"></i></a>'
+
+      - title: "PINN-SP1 application for absorption estimation in radiative transfer problems"
+        authors:
+          - R. A. S. Klein
+          - P. H. A. Konzen
+        publisher: "Poster, Sexto Colóquio de Matemática da Região Sul, UFSM, Santa Maria"
+        releaseDate: 2025
+        url: https://repositorio.ufsm.br/handle/1/39595
+        summary: '<a href="/assets/pdf/klein2025-colmatsul.pdf" target="_blank" aria-label="PDF" title="PDF"><i class="fa-solid fa-file-pdf fa-lg"></i></a>'
 
       - title: "Acceleration method for the particle transport equation with forward-peaked anisotropy via the Fokker-Planck approximation"
         authors:
@@ -92,30 +140,21 @@ cv:
         releaseDate: 2025
         url: https://lume.ufrgs.br/handle/10183/292076
 
-      - title: "PINN-SP1 for absorption estimation in radiative transfer: discrete detectors and sensitivity analysis"
+      - title: "Acceleration for the transport equation of highly charged particles by the Fokker-Planck equation"
         authors:
           - R. A. S. Klein
-        publisher: "Oral presentation, III ERMAC-SC, UFSC, Florianópolis"
-        releaseDate: 2026
-
-      - title: "PINN-SP1 application for absorption estimation in radiative transfer problems"
-        authors:
-          - R. A. S. Klein
-          - P. H. A. Konzen
-        publisher: "Poster, Sexto Colóquio de Matemática da Região Sul, UFSM, Santa Maria"
-        releaseDate: 2025
+          - J. C. L. Fernandes
+        publisher: "XLIII CNMAC"
+        releaseDate: 2024
+        summary: '<a href="/assets/pdf/klein2024-cnmac.pdf" target="_blank" aria-label="PDF" title="PDF"><i class="fa-solid fa-file-pdf fa-lg"></i></a>'
 
       - title: "Acceleration method for the particle transport equation with strong anisotropy"
         authors:
           - R. A. S. Klein
+          - J. C. L. Fernandes
         publisher: "Poster, 34th Brazilian Mathematical Colloquium, IMPA, Rio de Janeiro"
         releaseDate: 2023
-
-      - title: "A Fokker-Planck-based acceleration technique for multi-physics problems in highly forward-peaked scattering settings"
-        authors:
-          - R. A. S. Klein
-        publisher: "Poster, LACIAM, FGV EMAp, Rio de Janeiro"
-        releaseDate: 2023
+        summary: '<a href="/assets/pdf/klein2023-cbm.pdf" target="_blank" aria-label="PDF" title="PDF"><i class="fa-solid fa-file-pdf fa-lg"></i></a>'
 
       - title: "Acceleration method for the transport equation with forward-peaked anisotropy via the Fokker-Planck approximation"
         authors:
@@ -123,6 +162,33 @@ cv:
           - J. C. L. Fernandes
         publisher: "XI ERMAC-RS, Pelotas"
         releaseDate: 2023
+        url: https://www.even3.com.br/anais/xiermacrs/629261-METODO-DE-ACELERACAO-PARA-A-EQUACAO-DO-TRANSPORTE-COM-ANISOTROPIA-DE-PICO-AVANCADO-PELA-APROXIMACAO-DE-FOKKER-PLA
+        summary: '<a href="/assets/pdf/klein2023-ermac-rs.pdf" target="_blank" aria-label="PDF" title="PDF"><i class="fa-solid fa-file-pdf fa-lg"></i></a>'
+
+      - title: "A Fokker-Planck-based acceleration technique for multi-physics problems in highly forward-peaked scattering settings"
+        authors:
+          - R. A. S. Klein
+          - J. C. L. Fernandes
+        publisher: "Poster, LACIAM, FGV EMAp, Rio de Janeiro"
+        releaseDate: 2023
+        url: https://eventos.fgv.br/sites/eventos.fgv.br/files/arquivos/u1009/book_abstracts_laciam2023_0.pdf
+        summary: '<a href="/assets/pdf/klein2023-laciam.pdf" target="_blank" aria-label="PDF" title="PDF"><i class="fa-solid fa-file-pdf fa-lg"></i></a>'
+
+      - title: "A novel solution of the multi-group neutron diffusion equation by the Hankel transform formalism"
+        authors:
+          - R. A. S. Klein
+          - J. C. L. Fernandes
+        publisher: "Integral Methods in Science and Engineering, Birkhäuser, Cham (book chapter, pp. 157-168)"
+        releaseDate: 2022
+        url: https://doi.org/10.1007/978-3-031-07171-3_11
+
+      - title: "Hankel transform in a multigroup diffusion problem"
+        authors:
+          - R. A. S. Klein
+          - J. C. L. Fernandes
+        publisher: "Salão de Iniciação Científica, UFRGS"
+        releaseDate: 2022
+        url: https://youtu.be/OAk364-wJ0k
 
       - title: "Solution of the multi-group neutron diffusion equation via the Hankel transform"
         authors:
@@ -137,8 +203,13 @@ cv:
           - J. C. L. Fernandes
         publisher: "Salão de Iniciação Científica, UFRGS"
         releaseDate: 2020
+        summary: '<a href="/assets/pdf/klein2020-salao-ic.pdf" target="_blank" aria-label="PDF" title="PDF"><i class="fa-solid fa-file-pdf fa-lg"></i></a>'
 
     Awards:
+      - title: "Best work of the graduate session: Adaptive PINN-SP1: NTK-based penalties for noisy inverse problems in radiative transfer"
+        awarder: 2nd Graduate Studies Symposium (Salão da Pós-Graduação), UFRGS
+        date: 2026
+
       - title: "Doctoral research scholarship"
         awarder: CNPq
         date: 2025
